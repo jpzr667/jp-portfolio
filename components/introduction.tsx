@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import { TypeAnimation } from 'react-type-animation';
 
@@ -5,18 +7,30 @@ const Introduction = () => {
     return (
         <div className="z-20 w-full bg-darkBg/60">
             <div className="z-20 grid items-center h-full p-6 py-20 md:py-0 md:grid-cols-2">
-                <Image src="/home-4.png" priority width="800" height="800" alt="Avatar" />
+
+                {/* 1. Added a wrapper div here with 'flex justify-center' */}
+                <div className="flex justify-center w-full">
+                    <Image
+                        src="/home-jp-3.png"
+                        priority
+                        width="450"
+                        height="450"
+                        alt="Juan Pablo Zuñiga - Data Scientist"
+                    />
+                </div>
+
                 <div className="flex flex-col justify-center max-w-md">
-                    <h1 className="mb-5 text-2xl leading-tight text-center md:text-left md:text-4xl md:mb-10">Si puedes pensarlo, <br />
+                    <h1 className="mb-5 text-2xl leading-tight text-center md:text-left md:text-4xl md:mb-10">
+                        If you can think it, <br />
                         <TypeAnimation
                             sequence={[
-                                'puedes programarlo',
+                                'you can analyze it',
                                 1000,
-                                'puedes optimizarlo',
+                                'you can predict it',
                                 1000,
-                                'puedes implementarlo',
+                                'you can map it',
                                 1000,
-                                'puedes desarrollarlo',
+                                'you can automate it',
                                 1000
                             ]}
                             wrapper="span"
@@ -26,17 +40,19 @@ const Introduction = () => {
                         />
                     </h1>
 
-                    <p className="mx-auto mb-2 text-xl md:text-xl md:mx-0 md:mb-8">
-                        Como desarrollador frontend y creador de contenido, me dedico a combinar diseño y funcionalidad para crear experiencias digitales impactantes y accesibles.
+                    <p className="mx-auto mb-2 text-xl md:text-xl md:mx-0 md:mb-8 text-gray-300">
+                        Geospatial Data Scientist & Topographic Engineer.
+                        I specialize in transforming complex data into strategic solutions using Machine Learning,
+                        spatial analysis (GIS), and process automation with Python.
                     </p>
 
                     <div className="flex items-center justify-center gap-3 md:justify-start md:gap-10">
-                        <a href="/projects" className="px-3 py-2 my-2 transition-all border-2 cursor-pointer text-md w-fit rounded-xl hover:shadow-xl hover:shadow-white/50">
-                            Ver proyectos
+                        <a href="/portfolio" className="px-3 py-2 my-2 transition-all border-2 cursor-pointer text-md w-fit rounded-xl hover:shadow-xl hover:shadow-white/50">
+                            View Portfolio
                         </a>
-                        <a href="/contact"
+                        <a href="mailto:jpzr.667@gmail.com"
                             className="px-3 py-2 my-5 transition-all border-2 cursor-pointer text-md w-fit text-secondary border-secondary rounded-xl hover:shadow-xl hover:shadow-secondary" >
-                            Contacta conmigo
+                            Contact Me
                         </a>
                     </div>
                 </div>
